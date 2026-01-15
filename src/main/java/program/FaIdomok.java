@@ -1,8 +1,8 @@
 package program;
 
-import idomok.FaIdom;
-import idomok.Gomb;
-import idomok.Hasab;
+import hu.szamalk.idomok.FaIdom;
+import hu.szamalk.idomok.Gomb;
+import hu.szamalk.idomok.Hasab;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -17,6 +17,10 @@ public class FaIdomok {
 
     public void run() {
         //System.out.println(osszSuly());
+    }
+
+    public void ujIdom(FaIdom idom) {
+        idomok.add(new Gomb(20));
     }
 
     public double osszSuly() {
@@ -41,4 +45,7 @@ public class FaIdomok {
         return null;
     }
 
+    public List<FaIdom> getIdomok() {
+        return idomok;
+    }
 }

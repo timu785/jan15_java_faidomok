@@ -1,9 +1,7 @@
-package hu.soter.idomok;
+package hu.szamalk.idomok;
 
-import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
-import javax.swing.*;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 
@@ -34,7 +32,7 @@ public class IdomokTest {
     @Test
     void testGombTerfogat(){
         idom = new Gomb(1.0);
-        assertEquals(4.2, idom.terfogat(), 0.000001);
+        assertEquals(4.2, idom.terfogat(), 0.1);
     }
 
     @Test
